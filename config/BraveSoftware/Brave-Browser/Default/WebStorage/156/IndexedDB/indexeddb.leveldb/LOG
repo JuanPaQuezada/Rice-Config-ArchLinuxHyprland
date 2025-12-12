@@ -1,0 +1,36 @@
+2025/10/07-19:30:24.464 4e9 Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/156/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/07-19:30:24.465 4e9 Recovering log #37
+2025/10/07-19:30:24.655 4e9 Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/156/IndexedDB/indexeddb.leveldb/000037.log 
+2025/10/07-19:30:31.372 4ea Level-0 table #43: started
+2025/10/07-19:30:31.742 4ea Level-0 table #43: 2068606 bytes OK
+2025/10/07-19:30:31.902 4ea Delete type=0 #37
+2025/10/07-19:30:31.909 4e9 Compacting 1@1 + 2@2 files
+2025/10/07-19:30:32.113 4e9 Generated table #44@1: 4854 keys, 2161350 bytes
+2025/10/07-19:30:32.217 4e9 Generated table #45@1: 121 keys, 81787 bytes
+2025/10/07-19:30:32.217 4e9 Compacted 1@1 + 2@2 files => 2243137 bytes
+2025/10/07-19:30:32.315 4e9 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/10/07-19:30:32.316 4e9 Delete type=2 #40
+2025/10/07-19:30:32.316 4e9 Delete type=2 #43
+2025/10/07-19:30:32.316 4e9 Delete type=2 #39
+2025/10/07-19:30:52.733 4ea Level-0 table #47: started
+2025/10/07-19:30:53.090 4ea Level-0 table #47: 1963406 bytes OK
+2025/10/07-19:30:53.281 4ea Delete type=0 #42
+2025/10/07-19:31:19.236 4ea Compacting 1@1 + 1@2 files
+2025/10/07-19:31:19.637 4ea Generated table #48@1: 4414 keys, 1892329 bytes
+2025/10/07-19:31:19.638 4ea Compacted 1@1 + 1@2 files => 1892329 bytes
+2025/10/07-19:31:19.804 4ea compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/10/07-19:31:19.805 4ea Delete type=2 #44
+2025/10/07-19:31:19.805 4ea Delete type=2 #47
+2025/10/07-19:32:12.604 4ea Level-0 table #50: started
+2025/10/07-19:32:13.207 4ea Level-0 table #50: 2453118 bytes OK
+2025/10/07-19:32:13.683 4ea Delete type=0 #46
+2025/10/07-19:32:13.684 4f3 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/10/07-19:32:13.684 4ea Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x08\x04\x1f\x01'\x00T\x00E\x00A\x00M\x00S\x00S\x00P\x00F\x00I\x00L\x00E\x00B\x00R\x00O\x00W\x00S\x00E\x00R\x00W\x00I\x00T\x00H\x00L\x00E\x00G\x00A\x00C\x00Y\x00S\x00P\x00L\x00I\x00T\x00C\x00H\x00U\x00N\x00K\x00S\x00\x01'\x00T\x00E\x00A\x00M\x00S\x00S\x00P\x00F\x00I\x00L\x00E\x00B\x00R\x00O\x00W\x00S\x00E\x00R\x00W\x00I\x00T\x00H\x00L\x00E\x00G\x00A\x00C\x00Y\x00S\x00P\x00L\x00I\x00T\x00C\x00H\x00U\x00N\x00K\x00S' @ 113205 : 1
+2025/10/07-19:32:13.684 4ea Compacting 1@1 + 2@2 files
+2025/10/07-19:32:14.666 4ea Generated table #51@1: 4424 keys, 1957553 bytes
+2025/10/07-19:32:14.666 4ea Compacted 1@1 + 2@2 files => 1957553 bytes
+2025/10/07-19:32:15.128 4ea compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/07-19:32:15.129 4ea Delete type=2 #50
+2025/10/07-19:32:15.129 4ea Delete type=2 #48
+2025/10/07-19:32:15.129 4ea Delete type=2 #45
+2025/10/07-19:32:15.130 4ea Manual compaction at level-1 from '\x00\x08\x04\x1f\x01'\x00T\x00E\x00A\x00M\x00S\x00S\x00P\x00F\x00I\x00L\x00E\x00B\x00R\x00O\x00W\x00S\x00E\x00R\x00W\x00I\x00T\x00H\x00L\x00E\x00G\x00A\x00C\x00Y\x00S\x00P\x00L\x00I\x00T\x00C\x00H\x00U\x00N\x00K\x00S\x00\x01'\x00T\x00E\x00A\x00M\x00S\x00S\x00P\x00F\x00I\x00L\x00E\x00B\x00R\x00O\x00W\x00S\x00E\x00R\x00W\x00I\x00T\x00H\x00L\x00E\x00G\x00A\x00C\x00Y\x00S\x00P\x00L\x00I\x00T\x00C\x00H\x00U\x00N\x00K\x00S' @ 113205 : 1 .. (end); will stop at (end)

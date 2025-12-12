@@ -1,0 +1,6 @@
+2025/08/24-11:50:29.124 35c Creating DB /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.gandhi.com.mx_0.indexeddb.leveldb since it was missing.
+2025/08/24-11:50:29.326 35c Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.gandhi.com.mx_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/24-11:50:32.128 35c Level-0 table #5: started
+2025/08/24-11:50:32.199 35c Level-0 table #5: 1839 bytes OK
+2025/08/24-11:50:32.273 35c Delete type=0 #3
+2025/08/24-11:50:32.274 35c Manual compaction at level-0 from (begin) .. (end); will stop at (end)

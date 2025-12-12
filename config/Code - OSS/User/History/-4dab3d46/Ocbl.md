@@ -1,0 +1,29 @@
+Hola soy Juan Pablo
+
+Encabezados
+# Este es un header 1
+## Este es un header 2
+### Este es un header 3
+#### Este es un header 4
+##### Este es un header 5
+###### Este es un header 6
+
+**Negrita**
+_italia_
+*Cursiva*
+~~tachado~~
+
+>HOLA
+>>*"SO"*
+
+Listas
+Lista No Ordenada
+* Articulo 1
+* Articulo 2
+    * Articulo 2.1
+    
+Listas Ordenadas
+1. Articulo 1
+2. Articulo 2
+3. Articulo 3
+    3. Articulo 3.1

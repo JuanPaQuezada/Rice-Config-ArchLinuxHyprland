@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Ejecutar programa C++",
+            "type": "shell",
+            "command": "alacritty",
+            "args": [
+                "-e", 
+                "bash", "-c", "g++ ${file} -o ${fileDirname}/programa && ${fileDirname}/programa; read -p 'Presiona Enter para salir...'"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}

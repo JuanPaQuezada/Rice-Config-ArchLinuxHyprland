@@ -1,0 +1,65 @@
+file:///home/juanpa/documents/cursosGit/clubDeProgramacionCreativa/Club-de-Programacion-Creativa/09.Python/jpqj.ipynb {"mtime":1761168387589,"ctime":1761166081213,"size":927,"etag":"3f2nrkjmits","orphaned":false,"typeId":"notebook/jupyter-notebook/jupyter-notebook"}
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "31c1ef68",
+   "metadata": {},
+   "source": [
+    "# Variables y funciones\n",
+    "    Las variables...\n",
+    "    -str -> String\n",
+    "    -int -> interger\n",
+    "    -float\n",
+    "    -list\n",
+    "    -tupla\n",
+    "    -bool\n",
+    "    -Objeto de una clase"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "8f91ce63",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(\"Hola mundo\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d6256cef",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "nombre = input(\"Cual es tu nombre? \")\n",
+    "print(f\"Hola {nombre}\")"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "44e6825c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(\"Hola Mundoooo\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c8d0cf3f",
+   "metadata": {},
+   "source": []
+  }
+ ],
+ "metadata": {
+  "language_info": {
+   "name": "python"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

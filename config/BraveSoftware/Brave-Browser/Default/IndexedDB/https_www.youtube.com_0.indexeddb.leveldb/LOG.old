@@ -1,0 +1,100 @@
+2025/09/17-19:50:32.703 49f Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/17-19:50:32.704 49f Recovering log #541
+2025/09/17-19:50:32.831 49f Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000541.log 
+2025/09/17-19:50:41.337 4a0 Level-0 table #546: started
+2025/09/17-19:50:41.687 4a0 Level-0 table #546: 1844358 bytes OK
+2025/09/17-19:50:42.173 4a0 Delete type=0 #541
+2025/09/17-19:50:48.178 4a1 Compacting 1@1 + 1@2 files
+2025/09/17-19:50:48.661 4a1 Generated table #547@1: 2245 keys, 163774 bytes
+2025/09/17-19:50:48.661 4a1 Compacted 1@1 + 1@2 files => 163774 bytes
+2025/09/17-19:50:48.923 4a1 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/17-19:50:48.924 4a1 Delete type=2 #546
+2025/09/17-19:50:48.924 4a1 Delete type=2 #543
+2025/09/17-21:17:31.686 4a0 Level-0 table #549: started
+2025/09/17-21:17:31.863 4a0 Level-0 table #549: 1644511 bytes OK
+2025/09/17-21:17:31.961 4a0 Delete type=0 #545
+2025/09/17-21:40:49.890 4a0 Compacting 1@1 + 1@2 files
+2025/09/17-21:40:50.044 4a0 Generated table #550@1: 2276 keys, 104083 bytes
+2025/09/17-21:40:50.045 4a0 Compacted 1@1 + 1@2 files => 104083 bytes
+2025/09/17-21:40:50.118 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/17-21:40:50.118 4a0 Delete type=2 #547
+2025/09/17-21:40:50.118 4a0 Delete type=2 #549
+2025/09/17-22:39:54.450 4a1 Level-0 table #552: started
+2025/09/17-22:39:54.647 4a1 Level-0 table #552: 1866475 bytes OK
+2025/09/17-22:39:54.723 4a1 Delete type=0 #548
+2025/09/17-22:51:52.115 49f Compacting 1@1 + 1@2 files
+2025/09/17-22:51:52.279 49f Generated table #553@1: 2311 keys, 117878 bytes
+2025/09/17-22:51:52.279 49f Compacted 1@1 + 1@2 files => 117878 bytes
+2025/09/17-22:51:52.386 49f compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/17-22:51:52.387 49f Delete type=2 #552
+2025/09/17-22:51:52.387 49f Delete type=2 #550
+2025/09/20-15:39:20.581 4af Level-0 table #555: started
+2025/09/20-15:39:20.746 4af Level-0 table #555: 1707566 bytes OK
+2025/09/20-15:39:20.867 4af Delete type=0 #551
+2025/09/20-15:39:22.878 4a0 Compacting 1@1 + 1@2 files
+2025/09/20-15:39:23.070 4a0 Generated table #556@1: 2499 keys, 353074 bytes
+2025/09/20-15:39:23.070 4a0 Compacted 1@1 + 1@2 files => 353074 bytes
+2025/09/20-15:39:23.143 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/20-16:17:38.507 4a0 Level-0 table #558: started
+2025/09/20-16:17:38.740 4a0 Level-0 table #558: 1966061 bytes OK
+2025/09/20-16:17:38.939 4a0 Delete type=0 #554
+2025/09/20-16:17:38.939 4a0 Delete type=2 #555
+2025/09/20-16:17:38.939 4a0 Delete type=2 #553
+2025/09/20-23:21:11.051 4a0 Compacting 1@1 + 1@2 files
+2025/09/20-23:21:11.421 4a0 Generated table #559@1: 2383 keys, 111150 bytes
+2025/09/20-23:21:11.422 4a0 Compacted 1@1 + 1@2 files => 111150 bytes
+2025/09/20-23:21:11.528 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/20-23:21:11.529 4a0 Delete type=2 #558
+2025/09/20-23:21:11.530 4a0 Delete type=2 #556
+2025/09/21-16:32:53.256 4a0 Level-0 table #561: started
+2025/09/21-16:32:53.454 4a0 Level-0 table #561: 1569244 bytes OK
+2025/09/21-16:32:53.586 4a0 Delete type=0 #557
+2025/09/21-17:06:59.860 4a0 Compacting 1@1 + 1@2 files
+2025/09/21-17:07:00.143 4a0 Generated table #562@1: 2649 keys, 420654 bytes
+2025/09/21-17:07:00.143 4a0 Compacted 1@1 + 1@2 files => 420654 bytes
+2025/09/21-17:07:00.273 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/21-17:07:00.273 4a0 Delete type=2 #561
+2025/09/21-17:07:00.274 4a0 Delete type=2 #559
+2025/09/21-20:57:52.304 4a0 Level-0 table #564: started
+2025/09/21-20:57:52.862 4a0 Level-0 table #564: 1533207 bytes OK
+2025/09/21-20:57:52.996 4a0 Delete type=0 #560
+2025/09/21-21:44:03.712 4a0 Compacting 1@1 + 1@2 files
+2025/09/21-21:44:03.959 4a0 Generated table #565@1: 2930 keys, 703001 bytes
+2025/09/21-21:44:03.959 4a0 Compacted 1@1 + 1@2 files => 703001 bytes
+2025/09/21-21:44:04.033 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/21-21:44:04.034 4a0 Delete type=2 #564
+2025/09/21-21:44:04.034 4a0 Delete type=2 #562
+2025/09/21-22:52:39.071 4a0 Level-0 table #567: started
+2025/09/21-22:52:39.573 4a0 Level-0 table #567: 1857992 bytes OK
+2025/09/21-22:52:39.683 4a0 Delete type=0 #563
+2025/09/21-22:52:46.301 4a0 Compacting 1@1 + 1@2 files
+2025/09/21-22:52:46.637 4a0 Generated table #568@1: 2904 keys, 603049 bytes
+2025/09/21-22:52:46.637 4a0 Compacted 1@1 + 1@2 files => 603049 bytes
+2025/09/21-22:52:46.711 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/21-22:52:46.712 4a0 Delete type=2 #565
+2025/09/21-22:52:46.712 4a0 Delete type=2 #567
+2025/09/21-22:55:12.330 4a1 Level-0 table #570: started
+2025/09/21-22:55:12.460 4a1 Level-0 table #570: 1505235 bytes OK
+2025/09/21-22:55:12.557 4a1 Delete type=0 #566
+2025/09/21-22:55:26.305 49f Compacting 1@1 + 1@2 files
+2025/09/21-22:55:26.531 49f Generated table #571@1: 2661 keys, 265911 bytes
+2025/09/21-22:55:26.531 49f Compacted 1@1 + 1@2 files => 265911 bytes
+2025/09/21-22:55:26.604 49f compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/21-22:55:26.605 49f Delete type=2 #570
+2025/09/21-22:55:26.605 49f Delete type=2 #568
+2025/09/22-21:40:44.869 4a0 Level-0 table #573: started
+2025/09/22-21:40:45.100 4a0 Level-0 table #573: 1638044 bytes OK
+2025/09/22-21:40:45.286 4a0 Delete type=0 #569
+2025/09/22-21:49:09.688 4a0 Compacting 1@1 + 1@2 files
+2025/09/22-21:49:09.871 4a0 Generated table #574@1: 2717 keys, 317588 bytes
+2025/09/22-21:49:09.871 4a0 Compacted 1@1 + 1@2 files => 317588 bytes
+2025/09/22-21:49:09.945 4a0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/22-21:49:09.945 4a0 Delete type=2 #571
+2025/09/22-21:49:09.946 4a0 Delete type=2 #573
+2025/09/23-19:13:45.913 4a0 Level-0 table #576: started
+2025/09/23-19:13:46.022 4a0 Level-0 table #576: 1326111 bytes OK
+2025/09/23-19:13:46.192 4a0 Delete type=0 #572
+2025/09/23-22:26:49.374 49f Compacting 1@1 + 1@2 files
+2025/09/23-22:26:49.701 49f Generated table #577@1: 2932 keys, 596389 bytes
+2025/09/23-22:26:49.701 49f Compacted 1@1 + 1@2 files => 596389 bytes
+2025/09/23-22:26:50.063 49f compacted to: files[ 0 0 1 0 0 0 0 ]

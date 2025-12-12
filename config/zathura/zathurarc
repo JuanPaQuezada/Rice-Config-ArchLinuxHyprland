@@ -1,0 +1,11 @@
+# Tamaño y barras
+set guioptions "s v"
+set window-height 600
+set window-width 400
+
+# Recolor / modo oscuro
+set recolor
+set recolor-keephue false
+set recolor-darkcolor rgb(40,40,40,0.4)
+set recolor-lightcolor rgb(193,175,14,0.4)
+

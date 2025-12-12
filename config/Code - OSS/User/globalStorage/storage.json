@@ -1,0 +1,96 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "37b166e523140e575ced1db8f3900b67aad8e5d9b7f853da81203c70d445ca94",
+    "telemetry.devDeviceId": "7c871f66-8471-4810-b24a-e6fb39fc3763",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/juanpa/documents/cursosGit"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1762978410058"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/juanpa/proyecto-nuevo": "__default__profile__",
+            "file:///home/juanpa/documents/Pseudocodigos": "__default__profile__",
+            "file:///home/juanpa/documents/cursosGit": "__default__profile__",
+            "file:///home/juanpa/Backup": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/juanpa/documents/cursosGit",
+            "backupPath": "/home/juanpa/.config/Code - OSS/Backups/d6297fa66c1e67224b5f97ec227f75e1",
+            "uiState": {
+                "mode": 1,
+                "x": 595,
+                "y": 115,
+                "width": 1247,
+                "height": 933
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#303446",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#c6d0f5",
+            "background": "#303446",
+            "editorBackground": "#303446",
+            "titleBarBackground": "#232634",
+            "titleBarBorder": "rgba(0, 0, 0, 0)",
+            "activityBarBackground": "#232634",
+            "activityBarBorder": "rgba(0, 0, 0, 0)",
+            "sideBarBackground": "#292c3c",
+            "sideBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarBackground": "#232634",
+            "statusBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarNoFolderBackground": "#232634"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "25764450931709bdd84b29ea9b519a38": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "ef08b6995f755f57bd07192f29102886": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "ecb31a946dd626142b1babd45db5f7ca": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "a3f88947e4fac0cc27b8070c2190858c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

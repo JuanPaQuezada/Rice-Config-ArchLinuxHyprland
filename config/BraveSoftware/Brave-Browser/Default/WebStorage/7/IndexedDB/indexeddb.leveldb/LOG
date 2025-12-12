@@ -1,0 +1,6 @@
+2025/08/10-21:22:25.496 5e8 Creating DB /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/7/IndexedDB/indexeddb.leveldb since it was missing.
+2025/08/10-21:22:25.727 5e8 Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/7/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/08/10-21:33:52.136 5e9 Level-0 table #5: started
+2025/08/10-21:33:52.195 5e9 Level-0 table #5: 7245 bytes OK
+2025/08/10-21:33:52.269 5e9 Delete type=0 #3
+2025/08/10-21:33:52.270 5e9 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

@@ -1,0 +1,57 @@
+2025/09/06-13:22:02.580 37b Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mx.pinterest.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/06-13:22:02.582 37b Recovering log #10
+2025/09/06-13:22:02.582 37b Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_mx.pinterest.com_0.indexeddb.leveldb/000010.log 
+2025/09/06-13:30:52.112 37b Level-0 table #15: started
+2025/09/06-13:30:52.377 37b Level-0 table #15: 1751998 bytes OK
+2025/09/06-13:30:52.475 37b Delete type=0 #10
+2025/09/06-13:30:59.629 37c Compacting 1@1 + 1@2 files
+2025/09/06-13:30:59.966 37c Generated table #16@1: 91 keys, 18869 bytes
+2025/09/06-13:30:59.966 37c Compacted 1@1 + 1@2 files => 18869 bytes
+2025/09/06-13:31:00.040 37c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-13:31:00.041 37c Delete type=2 #12
+2025/09/06-13:31:00.041 37c Delete type=2 #15
+2025/09/06-13:34:00.041 37b Level-0 table #18: started
+2025/09/06-13:34:00.189 37b Level-0 table #18: 1756694 bytes OK
+2025/09/06-13:34:00.287 37b Delete type=0 #14
+2025/09/06-13:34:09.372 37d Compacting 1@1 + 1@2 files
+2025/09/06-13:34:10.101 37d Generated table #19@1: 94 keys, 12118 bytes
+2025/09/06-13:34:10.101 37d Compacted 1@1 + 1@2 files => 12118 bytes
+2025/09/06-13:34:10.208 37d compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-13:34:10.209 37d Delete type=2 #16
+2025/09/06-13:34:10.209 37d Delete type=2 #18
+2025/09/06-14:07:54.764 37c Level-0 table #21: started
+2025/09/06-14:07:54.915 37c Level-0 table #21: 1772311 bytes OK
+2025/09/06-14:07:55.023 37c Delete type=0 #17
+2025/09/06-14:08:03.436 37b Compacting 1@1 + 1@2 files
+2025/09/06-14:08:03.581 37b Generated table #22@1: 47 keys, 4873 bytes
+2025/09/06-14:08:03.581 37b Compacted 1@1 + 1@2 files => 4873 bytes
+2025/09/06-14:08:03.721 37b compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-14:08:03.722 37b Delete type=2 #21
+2025/09/06-14:08:03.722 37b Delete type=2 #19
+2025/09/06-14:16:27.403 37c Level-0 table #24: started
+2025/09/06-14:16:27.684 37c Level-0 table #24: 1718803 bytes OK
+2025/09/06-14:16:27.793 37c Delete type=0 #20
+2025/09/06-14:16:44.600 37b Compacting 1@1 + 1@2 files
+2025/09/06-14:16:44.698 37b Generated table #25@1: 50 keys, 2891 bytes
+2025/09/06-14:16:44.698 37b Compacted 1@1 + 1@2 files => 2891 bytes
+2025/09/06-14:16:44.794 37b compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-14:16:44.795 37b Delete type=2 #22
+2025/09/06-14:16:44.795 37b Delete type=2 #24
+2025/09/06-14:20:33.475 37d Level-0 table #27: started
+2025/09/06-14:20:33.686 37d Level-0 table #27: 1736893 bytes OK
+2025/09/06-14:20:33.761 37d Delete type=0 #23
+2025/09/06-14:20:49.117 37c Compacting 1@1 + 1@2 files
+2025/09/06-14:20:49.213 37c Generated table #28@1: 76 keys, 11753 bytes
+2025/09/06-14:20:49.213 37c Compacted 1@1 + 1@2 files => 11753 bytes
+2025/09/06-14:20:49.286 37c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-14:20:49.287 37c Delete type=2 #25
+2025/09/06-14:20:49.289 37c Delete type=2 #27
+2025/09/06-14:33:27.887 37c Level-0 table #30: started
+2025/09/06-14:33:28.584 37c Level-0 table #30: 1704461 bytes OK
+2025/09/06-14:33:28.793 37c Delete type=0 #26
+2025/09/06-14:33:33.523 387 Compacting 1@1 + 1@2 files
+2025/09/06-14:33:33.777 387 Generated table #31@1: 58 keys, 7084 bytes
+2025/09/06-14:33:33.778 387 Compacted 1@1 + 1@2 files => 7084 bytes
+2025/09/06-14:33:33.851 387 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/06-14:33:33.852 387 Delete type=2 #28
+2025/09/06-14:33:33.852 387 Delete type=2 #30

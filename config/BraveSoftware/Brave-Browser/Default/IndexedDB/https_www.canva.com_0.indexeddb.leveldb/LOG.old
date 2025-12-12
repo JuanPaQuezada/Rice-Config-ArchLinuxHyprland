@@ -1,0 +1,15 @@
+2025/09/02-21:30:38.268 37d Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.canva.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/02-21:30:38.342 37d Recovering log #31
+2025/09/02-21:30:39.002 37d Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.canva.com_0.indexeddb.leveldb/000031.log 
+2025/09/02-21:47:09.550 37b Level-0 table #36: started
+2025/09/02-21:47:09.762 37b Level-0 table #36: 1941474 bytes OK
+2025/09/02-21:47:09.872 37b Delete type=0 #31
+2025/09/02-21:49:03.515 37c Compacting 1@1 + 1@2 files
+2025/09/02-21:49:03.659 37c Generated table #37@1: 262 keys, 6671 bytes
+2025/09/02-21:49:03.660 37c Compacted 1@1 + 1@2 files => 6671 bytes
+2025/09/02-21:49:03.733 37c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/02-21:49:03.733 37c Delete type=2 #36
+2025/09/02-21:49:03.733 37c Delete type=2 #33
+2025/09/02-22:14:39.510 37c Level-0 table #39: started
+2025/09/02-22:14:39.726 37c Level-0 table #39: 2199707 bytes OK
+2025/09/02-22:14:39.824 37c Delete type=0 #35

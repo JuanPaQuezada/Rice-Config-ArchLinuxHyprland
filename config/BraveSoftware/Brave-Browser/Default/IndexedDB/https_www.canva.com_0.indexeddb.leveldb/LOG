@@ -1,0 +1,22 @@
+2025/09/05-18:50:07.946 37c Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.canva.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/09/05-18:50:08.006 37c Recovering log #38
+2025/09/05-18:50:08.046 37c Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_www.canva.com_0.indexeddb.leveldb/000038.log 
+2025/09/05-18:50:39.935 37c Level-0 table #42: started
+2025/09/05-18:50:39.995 37c Level-0 table #42: 30739 bytes OK
+2025/09/05-18:50:40.069 37c Delete type=0 #38
+2025/09/05-18:50:40.077 37c Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x05\x01\x02\x01\x15\x00a\x00n\x00a\x00l\x00y\x00t\x00i\x00c\x00s\x00-\x00U\x00A\x00G\x00Q\x00R\x00R\x00R\x00F\x00J\x009\x00Q' @ 233120 : 1
+2025/09/05-18:50:40.077 37c Compacting 1@0 + 1@1 files
+2025/09/05-18:50:40.174 37c Generated table #43@0: 8146 keys, 103031 bytes
+2025/09/05-18:50:40.174 37c Compacted 1@0 + 1@1 files => 103031 bytes
+2025/09/05-18:50:40.247 37c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/05-18:50:40.248 37c Delete type=2 #42
+2025/09/05-18:50:40.248 37c Delete type=2 #39
+2025/09/05-18:50:40.258 37c Manual compaction at level-0 from '\x00\x05\x01\x02\x01\x15\x00a\x00n\x00a\x00l\x00y\x00t\x00i\x00c\x00s\x00-\x00U\x00A\x00G\x00Q\x00R\x00R\x00R\x00F\x00J\x009\x00Q' @ 233120 : 1 .. (end); will stop at (end)
+2025/09/05-18:50:40.258 37c Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x05\x01\x02\x01\x15\x00a\x00n\x00a\x00l\x00y\x00t\x00i\x00c\x00s\x00-\x00U\x00A\x00G\x00Q\x00R\x00R\x00R\x00F\x00J\x009\x00Q' @ 233567 : 1
+2025/09/05-18:50:40.258 37c Compacting 1@1 + 1@2 files
+2025/09/05-18:50:40.319 37c Generated table #44@1: 264 keys, 10266 bytes
+2025/09/05-18:50:40.319 37c Compacted 1@1 + 1@2 files => 10266 bytes
+2025/09/05-18:50:40.393 37c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/09/05-18:50:40.393 37c Delete type=2 #43
+2025/09/05-18:50:40.393 37c Delete type=2 #37
+2025/09/05-18:50:40.394 37c Manual compaction at level-1 from '\x00\x05\x01\x02\x01\x15\x00a\x00n\x00a\x00l\x00y\x00t\x00i\x00c\x00s\x00-\x00U\x00A\x00G\x00Q\x00R\x00R\x00R\x00F\x00J\x009\x00Q' @ 233567 : 1 .. (end); will stop at (end)

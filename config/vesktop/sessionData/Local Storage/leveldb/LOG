@@ -1,0 +1,147 @@
+2025/09/21-18:24:50.017 8f9b Reusing MANIFEST /home/juanpa/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
+2025/09/21-18:24:50.652 8f9b Recovering log #9
+2025/09/21-18:24:50.707 8f9b Reusing old log /home/juanpa/.config/vesktop/sessionData/Local Storage/leveldb/000009.log 
+2025/09/21-19:47:18.609 8f9a Level-0 table #13: started
+2025/09/21-19:47:18.837 8f9a Level-0 table #13: 32416 bytes OK
+2025/09/21-19:47:18.998 8f9a Delete type=0 #9
+2025/09/21-22:41:50.380 8f9b Level-0 table #15: started
+2025/09/21-22:41:50.687 8f9b Level-0 table #15: 26151 bytes OK
+2025/09/21-22:41:50.797 8f9b Delete type=0 #12
+2025/09/21-22:44:41.141 8f9b Level-0 table #17: started
+2025/09/21-22:44:41.328 8f9b Level-0 table #17: 17877 bytes OK
+2025/09/21-22:44:41.426 8f9b Delete type=0 #14
+2025/09/21-22:44:41.452 8f9b Compacting 4@0 + 1@1 files
+2025/09/21-22:44:41.574 8f9b Generated table #18@0: 32 keys, 14056 bytes
+2025/09/21-22:44:41.574 8f9b Compacted 4@0 + 1@1 files => 14056 bytes
+2025/09/21-22:44:41.648 8f9b compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-22:44:41.649 8f9b Delete type=2 #13
+2025/09/21-22:44:41.649 8f9b Delete type=2 #15
+2025/09/21-22:44:41.649 8f9b Delete type=2 #10
+2025/09/21-22:44:41.649 8f9b Delete type=2 #17
+2025/09/21-22:44:41.649 8f9b Delete type=2 #8
+2025/09/21-22:46:38.036 8f9a Level-0 table #20: started
+2025/09/21-22:46:38.228 8f9a Level-0 table #20: 21611 bytes OK
+2025/09/21-22:46:38.343 8f9a Delete type=0 #16
+2025/09/21-22:47:58.386 8f9b Level-0 table #22: started
+2025/09/21-22:47:58.467 8f9b Level-0 table #22: 31445 bytes OK
+2025/09/21-22:47:58.552 8f9b Delete type=0 #19
+2025/09/21-22:49:18.274 8f9b Level-0 table #24: started
+2025/09/21-22:49:18.358 8f9b Level-0 table #24: 33144 bytes OK
+2025/09/21-22:49:18.454 8f9b Delete type=0 #21
+2025/09/21-22:50:41.213 8f9a Level-0 table #26: started
+2025/09/21-22:50:41.423 8f9a Level-0 table #26: 33516 bytes OK
+2025/09/21-22:50:41.518 8f9a Delete type=0 #23
+2025/09/21-22:50:41.520 8f9a Compacting 4@0 + 1@1 files
+2025/09/21-22:50:41.646 8f9a Generated table #27@0: 32 keys, 14941 bytes
+2025/09/21-22:50:41.646 8f9a Compacted 4@0 + 1@1 files => 14941 bytes
+2025/09/21-22:50:41.719 8f9a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-22:50:41.720 8f9a Delete type=2 #20
+2025/09/21-22:50:41.720 8f9a Delete type=2 #22
+2025/09/21-22:50:41.720 8f9a Delete type=2 #18
+2025/09/21-22:50:41.720 8f9a Delete type=2 #24
+2025/09/21-22:50:41.720 8f9a Delete type=2 #26
+2025/09/21-22:51:49.484 8f9a Level-0 table #29: started
+2025/09/21-22:51:49.966 8f9a Level-0 table #29: 31497 bytes OK
+2025/09/21-22:51:50.096 8f9a Delete type=0 #25
+2025/09/21-22:53:10.424 8f9a Level-0 table #31: started
+2025/09/21-22:53:10.632 8f9a Level-0 table #31: 31927 bytes OK
+2025/09/21-22:53:10.740 8f9a Delete type=0 #28
+2025/09/21-22:54:23.538 8f9b Level-0 table #33: started
+2025/09/21-22:54:23.622 8f9b Level-0 table #33: 33267 bytes OK
+2025/09/21-22:54:23.718 8f9b Delete type=0 #30
+2025/09/21-22:55:28.982 8f9a Level-0 table #35: started
+2025/09/21-22:55:29.124 8f9a Level-0 table #35: 31471 bytes OK
+2025/09/21-22:55:29.243 8f9a Delete type=0 #32
+2025/09/21-22:55:29.267 8f9a Compacting 4@0 + 1@1 files
+2025/09/21-22:55:29.392 8f9a Generated table #36@0: 32 keys, 15225 bytes
+2025/09/21-22:55:29.392 8f9a Compacted 4@0 + 1@1 files => 15225 bytes
+2025/09/21-22:55:29.466 8f9a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-22:55:29.466 8f9a Delete type=2 #27
+2025/09/21-22:55:29.467 8f9a Delete type=2 #31
+2025/09/21-22:55:29.467 8f9a Delete type=2 #35
+2025/09/21-22:55:29.467 8f9a Delete type=2 #29
+2025/09/21-22:55:29.467 8f9a Delete type=2 #33
+2025/09/21-22:56:33.692 8f9a Level-0 table #38: started
+2025/09/21-22:56:33.855 8f9a Level-0 table #38: 32321 bytes OK
+2025/09/21-22:56:33.974 8f9a Delete type=0 #34
+2025/09/21-22:57:44.210 8f9b Level-0 table #40: started
+2025/09/21-22:57:44.353 8f9b Level-0 table #40: 33538 bytes OK
+2025/09/21-22:57:44.461 8f9b Delete type=0 #37
+2025/09/21-22:58:45.225 8f9b Level-0 table #42: started
+2025/09/21-22:58:45.370 8f9b Level-0 table #42: 32167 bytes OK
+2025/09/21-22:58:45.477 8f9b Delete type=0 #39
+2025/09/21-22:59:48.663 8f9a Level-0 table #44: started
+2025/09/21-22:59:48.820 8f9a Level-0 table #44: 33475 bytes OK
+2025/09/21-22:59:48.927 8f9a Delete type=0 #41
+2025/09/21-22:59:48.953 8f9a Compacting 4@0 + 1@1 files
+2025/09/21-22:59:49.076 8f9a Generated table #45@0: 32 keys, 15727 bytes
+2025/09/21-22:59:49.076 8f9a Compacted 4@0 + 1@1 files => 15727 bytes
+2025/09/21-22:59:49.150 8f9a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-22:59:49.150 8f9a Delete type=2 #42
+2025/09/21-22:59:49.150 8f9a Delete type=2 #44
+2025/09/21-22:59:49.150 8f9a Delete type=2 #40
+2025/09/21-22:59:49.150 8f9a Delete type=2 #38
+2025/09/21-22:59:49.151 8f9a Delete type=2 #36
+2025/09/21-23:00:55.465 8f9b Level-0 table #47: started
+2025/09/21-23:00:55.605 8f9b Level-0 table #47: 31211 bytes OK
+2025/09/21-23:00:55.712 8f9b Delete type=0 #43
+2025/09/21-23:01:56.709 8f9b Level-0 table #49: started
+2025/09/21-23:01:56.797 8f9b Level-0 table #49: 32206 bytes OK
+2025/09/21-23:01:56.894 8f9b Delete type=0 #46
+2025/09/21-23:02:53.731 8f9b Level-0 table #51: started
+2025/09/21-23:02:53.908 8f9b Level-0 table #51: 33372 bytes OK
+2025/09/21-23:02:54.016 8f9b Delete type=0 #48
+2025/09/21-23:03:58.659 8f9a Level-0 table #53: started
+2025/09/21-23:03:58.791 8f9a Level-0 table #53: 33405 bytes OK
+2025/09/21-23:03:58.865 8f9a Delete type=0 #50
+2025/09/21-23:03:58.866 8f9b Compacting 4@0 + 1@1 files
+2025/09/21-23:03:58.970 8f9b Generated table #54@0: 32 keys, 16044 bytes
+2025/09/21-23:03:58.970 8f9b Compacted 4@0 + 1@1 files => 16044 bytes
+2025/09/21-23:03:59.043 8f9b compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-23:03:59.044 8f9b Delete type=2 #53
+2025/09/21-23:03:59.044 8f9b Delete type=2 #47
+2025/09/21-23:03:59.044 8f9b Delete type=2 #51
+2025/09/21-23:03:59.045 8f9b Delete type=2 #45
+2025/09/21-23:03:59.045 8f9b Delete type=2 #49
+2025/09/21-23:04:51.706 8f9b Level-0 table #56: started
+2025/09/21-23:04:51.820 8f9b Level-0 table #56: 33389 bytes OK
+2025/09/21-23:04:51.949 8f9b Delete type=0 #52
+2025/09/21-23:05:47.603 8f9b Level-0 table #58: started
+2025/09/21-23:05:47.723 8f9b Level-0 table #58: 33506 bytes OK
+2025/09/21-23:05:47.831 8f9b Delete type=0 #55
+2025/09/21-23:06:46.112 8f9b Level-0 table #60: started
+2025/09/21-23:06:46.289 8f9b Level-0 table #60: 33641 bytes OK
+2025/09/21-23:06:46.408 8f9b Delete type=0 #57
+2025/09/21-23:08:59.896 8f9b Level-0 table #62: started
+2025/09/21-23:09:00.039 8f9b Level-0 table #62: 33571 bytes OK
+2025/09/21-23:09:00.135 8f9b Delete type=0 #59
+2025/09/21-23:09:00.135 8f9b Compacting 4@0 + 1@1 files
+2025/09/21-23:09:00.239 8f9b Generated table #63@0: 32 keys, 16049 bytes
+2025/09/21-23:09:00.240 8f9b Compacted 4@0 + 1@1 files => 16049 bytes
+2025/09/21-23:09:00.314 8f9b compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-23:09:00.315 8f9b Delete type=2 #58
+2025/09/21-23:09:00.315 8f9b Delete type=2 #54
+2025/09/21-23:09:00.315 8f9b Delete type=2 #60
+2025/09/21-23:09:00.315 8f9b Delete type=2 #56
+2025/09/21-23:09:00.315 8f9b Delete type=2 #62
+2025/09/21-23:16:59.897 8f9b Level-0 table #65: started
+2025/09/21-23:17:00.053 8f9b Level-0 table #65: 32639 bytes OK
+2025/09/21-23:17:00.149 8f9b Delete type=0 #61
+2025/09/21-23:24:59.894 8f9b Level-0 table #67: started
+2025/09/21-23:24:59.945 8f9b Level-0 table #67: 30958 bytes OK
+2025/09/21-23:25:00.019 8f9b Delete type=0 #64
+2025/09/21-23:32:59.894 8f9b Level-0 table #69: started
+2025/09/21-23:33:00.028 8f9b Level-0 table #69: 29645 bytes OK
+2025/09/21-23:33:00.102 8f9b Delete type=0 #66
+2025/09/21-23:40:59.897 8f9b Level-0 table #71: started
+2025/09/21-23:41:00.024 8f9b Level-0 table #71: 29795 bytes OK
+2025/09/21-23:41:00.123 8f9b Delete type=0 #68
+2025/09/21-23:41:00.124 8f9a Compacting 4@0 + 1@1 files
+2025/09/21-23:41:00.205 8f9a Generated table #72@0: 32 keys, 16013 bytes
+2025/09/21-23:41:00.206 8f9a Compacted 4@0 + 1@1 files => 16013 bytes
+2025/09/21-23:41:00.279 8f9a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/09/21-23:41:00.280 8f9a Delete type=2 #71
+2025/09/21-23:41:00.280 8f9a Delete type=2 #69
+2025/09/21-23:41:00.281 8f9a Delete type=2 #67
+2025/09/21-23:41:00.281 8f9a Delete type=2 #65
+2025/09/21-23:41:00.281 8f9a Delete type=2 #63

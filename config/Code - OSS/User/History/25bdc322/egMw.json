@@ -1,0 +1,13 @@
+{
+    "json.schemas": [
+        
+    ],
+    "window.newWindowDimensions": "inherit",
+    "window.restoreWindows": "none",
+    "window.restoreFullscreen": false,
+    "window.zoomLevel": 0,
+    "editor.fontSize": 16,
+    "workbench.settings.applyToAllProfiles": [],
+    "terminal.external.linuxExec": "kitty",
+    "workbench.colorTheme": "Abyss",
+}

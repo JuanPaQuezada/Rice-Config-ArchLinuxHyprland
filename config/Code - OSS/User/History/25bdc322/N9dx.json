@@ -1,0 +1,10 @@
+{
+    "json.schemas": [
+        
+    ],
+    "window.newWindowDimensions": "inherit",
+    "window.restoreWindows": "none",
+    "window.restoreFullscreen": false,
+    "window.zoomLevel": 0,
+    "editor.fontSize": 15,
+}

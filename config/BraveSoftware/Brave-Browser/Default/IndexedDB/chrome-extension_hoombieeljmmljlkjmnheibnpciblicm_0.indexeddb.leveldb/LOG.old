@@ -1,0 +1,14 @@
+2025/10/22-14:20:41.019 42d Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_hoombieeljmmljlkjmnheibnpciblicm_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/22-14:20:41.035 42d Recovering log #22194
+2025/10/22-14:20:41.035 42d Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/chrome-extension_hoombieeljmmljlkjmnheibnpciblicm_0.indexeddb.leveldb/022194.log 
+2025/10/22-14:20:41.036 42d Delete type=2 #22192
+2025/10/22-14:20:41.358 439 Level-0 table #22199: started
+2025/10/22-14:20:41.407 439 Level-0 table #22199: 3100 bytes OK
+2025/10/22-14:20:41.481 439 Delete type=0 #22194
+2025/10/22-14:20:41.481 42e Manual compaction at level-0 from ' \xe6\x15\x00\x00\x00' @ 72057594037927935 : 1 .. ' \xe7\x15\x00\x00\x00' @ 0 : 0; will stop at ' \xe6\x15\x00\x00\x05' @ 185670 : 1
+2025/10/22-14:20:41.481 42e Compacting 1@0 + 1@1 files
+2025/10/22-14:20:41.530 42e Generated table #22200@0: 22 keys, 1714 bytes
+2025/10/22-14:20:41.530 42e Compacted 1@0 + 1@1 files => 1714 bytes
+2025/10/22-14:20:41.604 42e compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/22-14:20:41.604 42e Delete type=2 #22199
+2025/10/22-14:20:41.605 42e Manual compaction at level-0 from ' \xe6\x15\x00\x00\x05' @ 185670 : 1 .. ' \xe7\x15\x00\x00\x00' @ 0 : 0; will stop at (end)

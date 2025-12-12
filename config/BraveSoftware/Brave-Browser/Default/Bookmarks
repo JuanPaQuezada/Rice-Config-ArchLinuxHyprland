@@ -1,0 +1,80 @@
+{
+   "checksum": "61231e4f6fb37ea22b951c51e0431cf3",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13399875965658568",
+            "date_last_used": "13402110822349994",
+            "guid": "804afdc0-12fa-4aa0-8ab2-6dfac03c8f7e",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Apps | Microsoft 365 Copilot",
+            "type": "url",
+            "url": "https://m365.cloud.microsoft/apps?auth=2&home=1&origindomain=microsoft365"
+         }, {
+            "date_added": "13399949879142179",
+            "date_last_used": "13404360432745665",
+            "guid": "66433122-05aa-4e04-a4be-13771e017444",
+            "id": "7",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Inicio | AULA VIRTUAL LIC",
+            "type": "url",
+            "url": "https://aulavirtual.uaa.mx/"
+         }, {
+            "date_added": "13401504675373098",
+            "date_last_used": "13403161617972177",
+            "guid": "e873505d-fe25-4885-bcaa-01b23d7458c6",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "My classes | Oxford University Press",
+            "type": "url",
+            "url": "https://englishhub.oup.com/myClasses"
+         }, {
+            "date_added": "13402451153256804",
+            "date_last_used": "13402952790901255",
+            "guid": "6c39fc14-7ff9-4285-8792-124d48ec7451",
+            "id": "17",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "25:00 - Time to focus!",
+            "type": "url",
+            "url": "https://pomofocus.io/"
+         } ],
+         "date_added": "13399784578631559",
+         "date_last_used": "0",
+         "date_modified": "13402451153256804",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13399784578631559",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13399784578631559",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

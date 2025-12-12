@@ -1,0 +1,27 @@
+# Evitar carpetas del sistema (existen en tu PC, pero NO se suben)
+etc/
+home/
+NetworkManager/
+cups/
+audit/
+pacman.d/
+polkit-1/
+credstore/
+credstore.encrypted/
+
+# Archivos sensibles
+*.key
+*.pem
+*.crt
+*.nmconnection
+*.conf
+
+# Cache y otros
+.cache/
+*.log
+
+# WiFi backups
+wifi_backup/
+wifi.tar
+wifi.tar.gpg
+

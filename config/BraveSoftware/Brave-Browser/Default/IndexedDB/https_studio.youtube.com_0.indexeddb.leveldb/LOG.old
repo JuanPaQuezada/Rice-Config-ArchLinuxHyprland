@@ -1,0 +1,6 @@
+2025/08/30-23:23:37.742 943 Creating DB /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_studio.youtube.com_0.indexeddb.leveldb since it was missing.
+2025/08/30-23:23:37.912 943 Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_studio.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/30-23:26:01.946 940 Level-0 table #5: started
+2025/08/30-23:26:02.050 940 Level-0 table #5: 2537 bytes OK
+2025/08/30-23:26:02.157 940 Delete type=0 #3
+2025/08/30-23:26:02.158 940 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

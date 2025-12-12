@@ -1,0 +1,17 @@
+2025/12/11-16:18:53.319 4 Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/11-16:18:53.787 4 Recovering log #3917
+2025/12/11-16:18:53.817 4 Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/003917.log 
+2025/12/11-16:26:18.201 5 Level-0 table #3921: started
+2025/12/11-16:26:18.278 5 Level-0 table #3921: 20237 bytes OK
+2025/12/11-16:26:18.353 5 Delete type=0 #3917
+2025/12/11-16:26:18.354 5 Compacting 4@0 + 2@1 files
+2025/12/11-16:26:18.754 5 Generated table #3922@0: 1366 keys, 2102935 bytes
+2025/12/11-16:26:19.026 5 Generated table #3923@0: 2317 keys, 1173339 bytes
+2025/12/11-16:26:19.026 5 Compacted 4@0 + 2@1 files => 3276274 bytes
+2025/12/11-16:26:19.099 5 compacted to: files[ 0 2 1 0 0 0 0 ]
+2025/12/11-16:26:19.103 5 Delete type=2 #3921
+2025/12/11-16:26:19.103 5 Delete type=2 #3914
+2025/12/11-16:26:19.103 5 Delete type=2 #3910
+2025/12/11-16:26:19.103 5 Delete type=2 #3911
+2025/12/11-16:26:19.103 5 Delete type=2 #3918
+2025/12/11-16:26:19.103 5 Delete type=2 #3916

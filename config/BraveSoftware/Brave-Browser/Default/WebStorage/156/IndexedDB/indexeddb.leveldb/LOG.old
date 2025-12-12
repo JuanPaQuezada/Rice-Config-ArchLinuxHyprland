@@ -1,0 +1,14 @@
+2025/10/01-18:13:16.744 5a7 Reusing MANIFEST /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/156/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/10/01-18:13:16.745 5a7 Recovering log #32
+2025/10/01-18:13:17.114 5a7 Reusing old log /home/juanpa/.config/BraveSoftware/Brave-Browser/Default/WebStorage/156/IndexedDB/indexeddb.leveldb/000032.log 
+2025/10/01-18:13:17.587 5a7 Level-0 table #38: started
+2025/10/01-18:13:18.310 5a7 Level-0 table #38: 2576817 bytes OK
+2025/10/01-18:13:18.486 5a7 Delete type=0 #32
+2025/10/01-18:13:19.661 5a8 Compacting 1@1 + 2@2 files
+2025/10/01-18:13:21.067 5a8 Generated table #39@1: 4323 keys, 2145478 bytes
+2025/10/01-18:13:21.327 5a8 Generated table #40@1: 119 keys, 235585 bytes
+2025/10/01-18:13:21.327 5a8 Compacted 1@1 + 2@2 files => 2381063 bytes
+2025/10/01-18:13:21.445 5a8 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/10/01-18:13:21.446 5a8 Delete type=2 #34
+2025/10/01-18:13:21.446 5a8 Delete type=2 #38
+2025/10/01-18:13:21.446 5a8 Delete type=2 #35
