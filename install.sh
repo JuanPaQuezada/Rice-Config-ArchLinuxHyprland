@@ -24,11 +24,6 @@ echo "==> Restaurando configuraciones en ~/.config..."
 mkdir -p ~/.config
 cp -r config/* ~/.config/
 
-echo "==> Restaurando configuraciones del HOME..."
-cp -r home/.* ~ 2>/dev/null || true
-
-echo "==> Restaurando /etc..."
-sudo cp -r etc/* /etc/
 
 echo "==> Proceso completado."
 echo "Reinicia la sesión para aplicar cambios."
