@@ -1,6 +1,6 @@
 # 🐧 Arch Linux Hyprland Rice – Dotfiles
 
-Este repositorio contiene mi **configuración personal de Arch Linux con Hyprland**, enfocada en productividad, estética minimalista y reproducibilidad del sistema.
+Este repositorio contiene mi **configuración de mi rice en Arch Linux con Hyprland**, enfocada en productividad, estética minimalista y rendimiento del sistema.
 
 Está pensado como:
 - 📦 Backup de configuración
