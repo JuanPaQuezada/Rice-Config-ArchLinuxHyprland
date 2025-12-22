@@ -8,6 +8,7 @@ Está pensado como:
 - 💼 Portafolio técnico (Linux / Dev)
 
 ---
+<img width="1908" height="1074" alt="image" src="https://github.com/user-attachments/assets/f054bdf8-b774-4257-b65f-99dfdc1d7414" />
 
 ## ✨ Qué incluye
 
