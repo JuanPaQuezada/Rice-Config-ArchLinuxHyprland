@@ -23,6 +23,8 @@ Está pensado como:
 
 ---
 
+<img width="1910" height="1074" alt="image" src="https://github.com/user-attachments/assets/beb7894a-416d-4757-9524-3abd88d51267" />
+
 
 ---
 
